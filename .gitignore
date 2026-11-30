@@ -32,3 +32,7 @@ test-results/
 *.sqlite3-shm
 *.sqlite3-journal
 !*.traineddata.gz
+
+# capreplay 生成的数据与分析输出（含本地真值，不入库）
+/data/
+/out/
